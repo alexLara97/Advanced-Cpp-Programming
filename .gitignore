@@ -1,0 +1,84 @@
+# ------------------------------------
+# 1. GENERADOS POR C++ Y COMPILADOR (GCC/Clang)
+# ------------------------------------
+
+# Archivos objeto (intermedios de la compilación)
+*.o
+*.obj
+
+# Archivos de la librería estática/dinámica
+*.a
+*.lib
+*.so
+*.dll
+
+# Ejecutables (Archivos binarios del programa)
+*.exe
+*.out
+*.app
+a.out
+out
+
+# Archivos de información de depuración
+*.dSYM/
+*.pdb
+*.su
+
+# ------------------------------------
+# 2. GENERADOS POR SISTEMAS DE BUILD (CMake/Make)
+# ------------------------------------
+
+# Directorios de compilación comunes
+# Nota: Si tu carpeta 'build' tiene el código fuente, NO la ignores.
+# En este caso, asumimos que 'build' solo contiene compilados.
+/build/
+/bin/
+/lib/
+/tmp/
+
+# Archivos específicos de Make/Ninja
+Makefile.local
+*.mk
+
+# Archivos de caché y configuración de CMake
+CMakeCache.txt
+CMakeFiles/
+Testing/
+_CPack_Packages/
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+
+# ------------------------------------
+# 3. GENERADOS POR IDE / EDITOR (VS Code)
+# ------------------------------------
+
+# Directorio de configuración de VS Code (configuración de workspace)
+# IMPORTANTE: Si necesitas compartir las configuraciones de tasks.json o launch.json
+# con otros desarrolladores, COMENTA O ELIMINA estas líneas.
+.vscode/
+
+# Historial de sesión local de VS Code
+.vscode-test/
+
+# Archivos de caché de búsqueda
+.cproject
+.settings
+.vs/
+
+# ------------------------------------
+# 4. MISCELÁNEA
+# ------------------------------------
+
+# Archivos de log
+*.log
+
+# Archivos de copias de seguridad de editores de texto
+*~
+#*#
+
+# Archivos de sistema de macOS
+.DS_Store
+
+# Archivos de sistema de Windows
+Thumbs.db
